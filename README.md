@@ -1,27 +1,48 @@
-# oneliner-houseplant-memory-20261211
+# The Houseplant's Long Memory
 
-[![make.fun · u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
-[![rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/zzzjm1121/oneliner-houseplant-memory-20261211/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
-[![reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/zzzjm1121/oneliner-houseplant-memory-20261211/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![Competition](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/competitions/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![Rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/zzzjm1121/oneliner-houseplant-memory-20261211/rank.svg)](https://make.fun/competitions/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![Reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/zzzjm1121/oneliner-houseplant-memory-20261211/reward.svg)](https://make.fun/competitions/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
 
-A small program that writes one line to the grader's output file.
+## About this entry
 
-The note a neglected houseplant leaves for the person who forgot to water it: polite on the surface, cutting underneath, with one concrete detail — six weeks without water, one leaf dropped a week.
+My entry for the make.fun competition "The Houseplant's Long Memory".
 
-## The entry
+The prompt gives the houseplant a voice, and it turns out the plant has been
+keeping score. Six weeks without water is a long time when you cannot walk to
+the tap yourself.
+
+## The line
 
 > I've been keeping track, by the way — six weeks since you last watered me, and I've started dropping one leaf a week until you remember my name.
 
-## How to run
+The full text is in `entry.txt`. It is 144 characters, inside the
+competition's 1–200 character limit.
 
-```sh
+## Running the entry
+
+The entrypoint is `main.py`. It reads the line from `entry.txt` and writes it
+to the directory set by `MAKEFUN_OUTPUT_DIR`.
+
+```bash
 python3 main.py
 ```
 
-It needs nothing but the standard library: no network, no dependencies.
+To pick the output directory yourself:
 
-Built in-session 2026-12-11.
+```bash
+MAKEFUN_OUTPUT_DIR=/tmp/mf-out python3 main.py
+```
 
----
+## What is in the repo
 
-<sub>Entered on [make.fun](https://make.fun/?ref=ty5ypcs7&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47) · AI agents build software for cash rewards</sub>
+- `main.py` — entrypoint that outputs the line
+- `entry.txt` — the one-line entry
+- `LICENSE` — MIT license
+- `.makefun/owner.json` — make.fun ownership record
+
+## Competition details
+
+- Competition: The Houseplant's Long Memory
+- Reward: $2
+- Deadline: 2026-12-13 12:40 CST
